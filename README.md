@@ -1,20 +1,30 @@
-[![Subhaan · Full-stack developer · @subhaan077](./profile.svg)](https://subhaan077.github.io/)
+[![Subhaan · Full-stack developer · Pakistan](./profile.svg)](https://subhaan077.github.io/)
 
-I build web and Android apps. My work ranges from a crochet storefront in Quetta to an offline ledger for friends sharing hostel expenses.
+[Portfolio](https://subhaan077.github.io/) · [Open-source TypeScript](https://github.com/subhaan077/contrast-pair) · [Project gallery](https://subhaan077.github.io/#screens)
 
-**[View my portfolio ↗](https://subhaan077.github.io/)** &nbsp; · &nbsp; [Browse 91 screenshots](https://subhaan077.github.io/#screens) &nbsp; · &nbsp; [Portfolio source](https://github.com/subhaan077/subhaan077.github.io)
+I’m interested in what happens when someone stops halfway through a task. A shopper wants to check delivery before signing in. A roommate can pay only part of a bill. Those moments shaped two products I built in Pakistan.
 
-## Selected work
+## Hisaab · Offline Android ledger
 
-| [Cutie’s Craft](https://github.com/subhaan077/cuties-craft) · Web | [Hisaab](https://github.com/subhaan077/hisaab) · Android |
-| --- | --- |
-| [![Crochet storefront](https://raw.githubusercontent.com/subhaan077/cuties-craft/main/screenshots/craft-desktop-home.jpg)](https://subhaan077.github.io/?project=craft#screens) | [![Who pays whom in Hisaab](https://raw.githubusercontent.com/subhaan077/hisaab/main/screenshots/khata-desktop-dark-payments.jpg)](https://subhaan077.github.io/?project=khata#screens) |
-| Customers can build gift boxes and check delivery costs before signing in. A separate dashboard helps the studio manage its catalog. | Roommates can split bills offline, record partial payments and carry balances into the next month in English, Roman Urdu or Urdu. |
-| Next.js · TypeScript · Supabase · Clerk | React · TypeScript · Java · Android WebView |
-| [Visit shop ↗](https://cutiescraft-next.vercel.app) · [Case study](https://github.com/subhaan077/cuties-craft) | [Get APK ↓](https://github.com/subhaan077/hisaab/releases/latest/download/Hisaab.apk) · [Case study](https://github.com/subhaan077/hisaab) |
+[![Hisaab showing who pays whom after a partial repayment](https://raw.githubusercontent.com/subhaan077/hisaab/main/screenshots/khata-desktop-dark-payments.jpg)](https://subhaan077.github.io/hisaab.html)
 
-## Engineering notes
+Ahmed owes Rs. 700 and Hassan owes Rs. 1,000. How do you carry Rs. 1,700 into a new month without counting dinner twice? Hisaab keeps opening balances separate from new expenses.
 
-- **Keeping balances accurate** — If someone pays Rs. 300 toward a Rs. 1,000 share, only Rs. 700 should carry forward. [See the payment flow](https://subhaan077.github.io/?project=khata&layout=phone&theme=dark#screens).
-- **Designing a guest cart** — A shopper can see how a Rs. 200 bookmark becomes a Rs. 450 order with delivery. [See the storefront flow](https://subhaan077.github.io/?project=craft&layout=desktop#screens).
-- **Testing this portfolio** — I check the gallery against the actual image files so missing screenshots and duplicate entries are caught before publishing. [Read the tests](https://github.com/subhaan077/subhaan077.github.io/blob/main/gallery.test.mjs).
+**React · TypeScript · Java · Android WebView**
+
+[Case study and 30s walkthrough](https://subhaan077.github.io/hisaab.html) · [Release notes](https://github.com/subhaan077/hisaab/releases/latest) · [Android APK ↓](https://github.com/subhaan077/hisaab/releases/latest/download/Hisaab.apk)
+
+## Cutie’s Craft · Crochet storefront
+
+[![The Quetta studio’s handmade crochet storefront](https://raw.githubusercontent.com/subhaan077/cuties-craft/main/screenshots/craft-desktop-home.jpg)](https://subhaan077.github.io/craft.html)
+
+A guest can check a bookmark’s full delivered price before creating an account. The studio manages its catalog separately from the customer storefront.
+
+**Next.js · TypeScript · Clerk · Supabase**
+
+[Visit the shop](https://cutiescraft-next.vercel.app) · [Case study and 30s walkthrough](https://subhaan077.github.io/craft.html) · [Architecture](https://github.com/subhaan077/cuties-craft#how-it-fits-together)
+
+## Public code
+
+- [Contrast Pair](https://github.com/subhaan077/contrast-pair) checks text colours without rounding away a failing contrast ratio. [Try it](https://subhaan077.github.io/#contrast) or [inspect the tests](https://github.com/subhaan077/contrast-pair/blob/main/index.test.mjs).
+- [My portfolio](https://github.com/subhaan077/subhaan077.github.io) uses HTML, CSS and JavaScript modules. Its [automated checks](https://github.com/subhaan077/subhaan077.github.io/actions) cover gallery assets, navigation, links and colour contrast.
